@@ -18,9 +18,11 @@ class MainView extends StatelessWidget {
       body: SafeArea(
         child: Stack(
           children: [
-            SvgPicture.asset(
-              "assets/images/bg.svg",
-              fit: BoxFit.cover,
+            SizedBox.expand(
+              child: SvgPicture.asset(
+                "assets/images/bg.svg",
+                fit: BoxFit.cover,
+              ),
             ),
             Container(
               decoration: const BoxDecoration(

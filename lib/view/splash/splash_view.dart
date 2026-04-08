@@ -35,9 +35,11 @@ class _SplashViewState extends State<SplashView> {
     return Scaffold(
       body: Stack(
         children: [
-          SvgPicture.asset(
-            "assets/images/bg.svg",
-            fit: BoxFit.cover,
+          SizedBox.expand(
+            child: SvgPicture.asset(
+              "assets/images/bg.svg",
+              fit: BoxFit.cover,
+            ),
           ),
           const Center(
             child: Column(
