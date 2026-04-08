@@ -54,6 +54,7 @@ class DownloadButton extends StatelessWidget {
                   const ColorFilter.mode(Colors.white, BlendMode.srcIn),
             ),
           ],
+          //
         ),
       ),
     );
