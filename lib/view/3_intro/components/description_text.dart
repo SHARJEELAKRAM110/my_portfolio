@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:my_portfolio/res/my_strings.dart';
 
-//sharjeel
 class AnimatedDescriptionText extends StatelessWidget {
   const AnimatedDescriptionText(
       {super.key, required this.start, required this.end});
