@@ -16,7 +16,7 @@ class About extends StatelessWidget {
           const DrawerImage(),
           const Spacer(),
           Text(
-            'Muhammad Omer Jahangir',
+            'Sharjeel Akram',
             style: Theme.of(context).textTheme.titleSmall,
           ),
           const SizedBox(

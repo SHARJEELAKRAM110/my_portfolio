@@ -12,7 +12,7 @@ class DownloadButton extends StatelessWidget {
       onTap: () {
         // CV
         launchUrl(Uri.parse(
-            'https://drive.google.com/file/d/1phlbWc7THeZVtNHYUZLT4uzEeZeH6o_p/view?usp=sharing'));
+            'https://drive.google.com/file/d/1ob3_8RLORpiawZbzjCJMSS1GfSBejwkQ/view?usp=sharing'));
       },
       child: Container(
         alignment: Alignment.center,

@@ -12,7 +12,7 @@ class ConnectButton extends StatelessWidget {
       padding: const EdgeInsets.symmetric(vertical: defaultPadding),
       child: InkWell(
         onTap: () {
-          launchUrl(Uri.parse('https://wa.me/+923017426900'));
+          launchUrl(Uri.parse('https://wa.me/+923707032348'));
         },
         borderRadius: BorderRadius.circular(defaultPadding + 10),
         child: Container(
